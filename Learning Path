@@ -1,0 +1,51 @@
+**Your direction: AI-assisted systems engineering—build useful software and hardware, use AI to accelerate the work, and verify results independently.**
+
+Keep **Research Scout as your main project** and **RF as your hardware investigation**. Learn through those projects rather than starting additional ones.
+
+### Your condensed learning roadmap
+
+| Stage | Learn | Best resources | Evidence to produce |
+|---|---|---|---|
+| **1. Reliable Python** | Data structures → functions → exceptions → JSON → logging → context managers → tests | [Intermediate Python course](https://www.youtube.com/watch?v=HGOBQPFzWKo) + [CS50P unit testing](https://cs50.harvard.edu/python/weeks/5/) | Scout reads records, validates fields, removes duplicates, filters by constraints, and saves a summary |
+| **2. Modern development** | Git, debugging, environments, small changes, AI coding agents, and verification | [MIT Missing Semester](https://missing.csail.mit.edu/2026/), including [Agentic Coding](https://missing.csail.mit.edu/2026/agentic-coding/) | Another person can install, run, and understand your tested project |
+| **3. Data and AI foundations** | SQL, data quality, linear algebra, probability, regression, neural networks, optimization, and generalization | [CS50 SQL](https://cs50.harvard.edu/sql/) + [Dive into Deep Learning](https://d2l.ai/) | A reproducible analysis and a small model compared against a simple baseline |
+| **4. Dependable AI applications** | Retrieval, source tracking, structured outputs, tool use, evaluation, monitoring, permissions, and fallbacks | [Full Stack LLM Bootcamp](https://fullstackdeeplearning.com/llm-bootcamp/) + [Anthropic’s deployment playbook](https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents) | Scout helps real testers complete a defined task, with measured quality, latency, cost, and failures |
+| **5. Circuits and hardware optimization** | Circuit laws → amplifiers → frequency response → noise/stability → measurement → tolerance analysis | [TI Precision Labs](https://www.ti.com/en-us/design-development/educational-resources/video/series/precision-labs/ti-precision-labs-op-amps) + [LTspice tolerance analysis](https://www.analog.com/en/resources/technical-articles/how-to-model-statistical-tolerance-analysis.html) | Compare amplifier/filter designs and verify a performance improvement with explicit tradeoffs |
+| **6. Systems depth** | Digital logic, computer architecture, C, memory, processes, networking, and concurrency | [Nand2Tetris](https://www.nand2tetris.org/) + [Computer Systems: A Programmer’s Perspective](https://csapp.cs.cmu.edu/3e/labs.html) | Explain where computation, memory, and data movement limit a working system |
+| **7. Advanced specialization** | Embedded optimization, parallel computing, model deployment, or GPU performance | [CMU Parallel Computing](https://csd.cs.cmu.edu/course/15418/s26) + relevant [Edge Impulse](https://docs.edgeimpulse.com/studio/projects/dashboard/target-device) or [CUDA](https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html) documentation | A measured improvement in speed, energy, memory, or cost while preserving required correctness |
+
+**Study stages 1–2 now.** Start circuits alongside them as your RF work permits. Later stages are a progression, not simultaneous assignments.
+
+The Python video and LLM Bootcamp are older resources; use their enduring concepts and check implementation details against current documentation.
+
+### Your working method
+
+**Specify → inspect → plan → build → test → explain → measure.**
+
+- **When learning:** attempt it yourself; use AI for hints, explanations, and critique.
+- **When delivering familiar work:** delegate bounded tasks you can review and verify.
+- Give AI relevant files, requirements, examples, documentation, and test commands.
+- Keep changes small. Add agents or automation when evidence justifies the complexity.
+
+### Connect Scout and RF
+
+**Scout:** retrieve trustworthy technical sources, compare options against constraints, and explain recommendations.
+
+**RF:** make predictions, simulate alternatives, measure behavior, and investigate discrepancies.
+
+**Shared workflow:** use Python to validate data, calculate metrics, plot tradeoffs, and generate reproducible reports. Keep simulated and measured results clearly separated.
+
+For hardware, define “better” before optimizing: **lower power, lower cost, better signal quality, faster operation, or greater robustness**. Check AI suggestions against calculations, manufacturer documentation, simulations, and measurements.
+
+**Your immediate deliverable:** a tested Scout record-processing tool. Then reuse those Python skills to analyze RF simulation exports.
+
+
+Your standard throughout is:
+
+"I understand what I built, can demonstrate whether it works, and can explain what improved, what it cost, and what remains uncertain.”
+
+
+
+**************made with ai; chatgpt pro***********************************
+
+> **“I understand what I built, can demonstrate whether it works, and can explain what improved, what it cost, and what remains uncertain.”**
